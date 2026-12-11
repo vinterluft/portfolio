@@ -1,0 +1,110 @@
+/* 
+Colors
+Background: #090909
+Text: #fefffc
+Links: #129490
+Visited: #941269
+Primary: #9792e3
+Secondary: #573280
+Alert: #803232
+
+Fonts
+Lilex: Structure
+Playpen Sans: Subheaders
+Caveat: Hero/Signature
+Indie Flowers: Margin/Notes
+Crafy Girls: Loud/Display
+Yardings: Pixel Icons
+
+*/
+
+/* Fonts */
+
+.crafty-girls {
+  font-family: "Crafty Girls", cursive;
+  font-style: normal;
+}
+
+.playpen-sans {
+  font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.indie-flowers {
+  font-family: "Indie Flower", cursive;
+  font-style: normal;
+}
+
+.lilex {
+  font-family: "Lilex", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.caveat {
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.yarndings {
+  font-family: "Yarndings 12", system-ui;
+  font-style: normal;
+}
+
+/* Text color */
+
+.dark-color {
+  color: #090909;
+}
+
+.light-color {
+  color: #fefffc;
+}
+
+.link-color {
+  color: #129490;
+}
+
+.visited-color {
+  color: #941269;
+}
+
+.primary-color {
+  color: #9792e3;
+}
+
+.secondary-color {
+  color: #573280;
+}
+
+.alert {
+  color: #803232;
+}
+
+/* The rest */
+
+body {
+  background-color: #090909;
+  color: #fefffc;
+}
+
+*::selection {
+  background: #eecc21;
+  color: black;
+}
+
+a {
+  color: #129490;
+}
+
+a:visited {
+  color: #941269;
+}
+
+.btn {
+  color: #9792e3;
+  border-color: #9792e3;
+  background-color: transparent;
+}
